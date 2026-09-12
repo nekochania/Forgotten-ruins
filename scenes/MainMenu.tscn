@@ -1,0 +1,63 @@
+[gd_scene format=3 uid="uid://c4jng1ow38evi"]
+
+[ext_resource type="Script" uid="uid://uaf2bsyxb1dh" path="res://scripts/ui/main_menu.gd" id="1_yqorp"]
+
+[node name="MainMenu" type="Control" unique_id=1643723954]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_yqorp")
+
+[node name="game_Name" type="Label" parent="." unique_id=1889416202]
+layout_mode = 0
+offset_left = 41.0
+offset_top = 67.0
+offset_right = 257.0
+offset_bottom = 121.0
+text = "Game Name
+"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1732286438]
+layout_mode = 0
+offset_left = 43.0
+offset_top = 134.0
+offset_right = 294.0
+offset_bottom = 592.0
+
+[node name="play_Button" type="Button" parent="VBoxContainer" unique_id=1617292888]
+layout_mode = 2
+text = "play"
+
+[node name="saves_Button" type="Button" parent="VBoxContainer" unique_id=956982583]
+layout_mode = 2
+text = "saves
+"
+
+[node name="achivements_Button" type="Button" parent="VBoxContainer" unique_id=411145884]
+layout_mode = 2
+text = "achivements"
+
+[node name="collections_Button" type="Button" parent="VBoxContainer" unique_id=1664949144]
+layout_mode = 2
+text = "collections
+"
+
+[node name="options_Button" type="Button" parent="VBoxContainer" unique_id=69996014]
+layout_mode = 2
+text = "options
+"
+
+[node name="exit_button" type="Button" parent="VBoxContainer" unique_id=1465960893]
+layout_mode = 2
+text = "exit game
+"
+
+[connection signal="pressed" from="VBoxContainer/play_Button" to="." method="_on_play_button_pressed"]
+[connection signal="pressed" from="VBoxContainer/saves_Button" to="." method="_on_saves_button_pressed"]
+[connection signal="pressed" from="VBoxContainer/achivements_Button" to="." method="_on_achivements_button_pressed"]
+[connection signal="pressed" from="VBoxContainer/collections_Button" to="." method="_on_collections_button_pressed"]
+[connection signal="pressed" from="VBoxContainer/options_Button" to="." method="_on_options_button_pressed"]
+[connection signal="pressed" from="VBoxContainer/exit_button" to="." method="_on_exit_button_pressed"]

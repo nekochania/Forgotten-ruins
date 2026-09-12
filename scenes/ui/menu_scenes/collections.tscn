@@ -1,0 +1,129 @@
+[gd_scene format=3 uid="uid://c8iaq3yqicnnn"]
+
+[ext_resource type="PackedScene" uid="uid://clg4lk3irufox" path="res://scenes/ui/ui_items/back_button.tscn" id="1_fx0na"]
+
+[node name="Control" type="Control" unique_id=1144288633]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Background" type="ColorRect" parent="." unique_id=489637427]
+layout_mode = 0
+offset_right = 1151.0
+offset_bottom = 646.0
+color = Color(0, 0, 0, 1)
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=776150135]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 40
+theme_override_constants/margin_top = 40
+theme_override_constants/margin_right = 40
+theme_override_constants/margin_bottom = 40
+
+[node name="back_Button" parent="." unique_id=1403659426 instance=ExtResource("1_fx0na")]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 0
+offset_left = 1011.0
+offset_top = 35.0
+offset_right = 1111.0
+offset_bottom = 89.0
+size_flags_horizontal = 0
+size_flags_vertical = 0
+vertical_icon_alignment = 2
+
+[node name="Label" type="Label" parent="." unique_id=1485101915]
+layout_mode = 0
+offset_left = 40.0
+offset_top = 40.0
+offset_right = 926.0
+offset_bottom = 63.0
+text = "Собранные предметы"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=769431276]
+layout_mode = 0
+offset_top = 90.0
+offset_right = 1153.0
+offset_bottom = 647.0
+
+[node name="CategoryBar" type="HBoxContainer" parent="VBoxContainer" unique_id=1619890282]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 20
+alignment = 1
+
+[node name="NotesButton" type="Button" parent="VBoxContainer/CategoryBar" unique_id=288373599]
+layout_mode = 2
+size_flags_vertical = 0
+text = "записки "
+
+[node name="NpcButton" type="Button" parent="VBoxContainer/CategoryBar" unique_id=1739710896]
+layout_mode = 2
+size_flags_vertical = 0
+text = "нпс"
+
+[node name="LocationsButton" type="Button" parent="VBoxContainer/CategoryBar" unique_id=1784414526]
+layout_mode = 2
+size_flags_vertical = 0
+text = "локации"
+
+[node name="ItemsButton" type="Button" parent="VBoxContainer/CategoryBar" unique_id=2095705836]
+layout_mode = 2
+size_flags_vertical = 0
+text = "предметы"
+
+[node name="HSplitContainer" type="HSplitContainer" parent="VBoxContainer" unique_id=63508580]
+layout_mode = 2
+size_flags_vertical = 3
+size_flags_stretch_ratio = 0.0
+
+[node name="EntryList" type="ItemList" parent="VBoxContainer/HSplitContainer" unique_id=1811340778]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="DetailPanel" type="PanelContainer" parent="VBoxContainer/HSplitContainer" unique_id=2047911204]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 2.05
+
+[node name="VBoxContainer" type="VBoxContainer" parent="VBoxContainer/HSplitContainer/DetailPanel" unique_id=1276271528]
+layout_mode = 2
+
+[node name="EntryIcon" type="TextureRect" parent="VBoxContainer/HSplitContainer/DetailPanel/VBoxContainer" unique_id=1127465515]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+
+[node name="EntryName" type="Label" parent="VBoxContainer/HSplitContainer/DetailPanel/VBoxContainer" unique_id=354686367]
+layout_mode = 2
+text = "Название"
+
+[node name="NotesTabs" type="TabContainer" parent="VBoxContainer/HSplitContainer/DetailPanel/VBoxContainer" unique_id=1007930559]
+layout_mode = 2
+size_flags_vertical = 3
+current_tab = 0
+
+[node name="RichTextLabel" type="RichTextLabel" parent="VBoxContainer/HSplitContainer/DetailPanel/VBoxContainer/NotesTabs" unique_id=431751906]
+layout_mode = 2
+metadata/_tab_index = 0
+
+[node name="RichTextLabel2" type="RichTextLabel" parent="VBoxContainer/HSplitContainer/DetailPanel/VBoxContainer/NotesTabs" unique_id=111588159]
+visible = false
+layout_mode = 2
+metadata/_tab_index = 1
+
+[node name="RichTextLabel3" type="RichTextLabel" parent="VBoxContainer/HSplitContainer/DetailPanel/VBoxContainer/NotesTabs" unique_id=37247419]
+visible = false
+layout_mode = 2
+metadata/_tab_index = 2
+
+[node name="RichTextLabel4" type="RichTextLabel" parent="VBoxContainer/HSplitContainer/DetailPanel/VBoxContainer/NotesTabs" unique_id=1851638428]
+visible = false
+layout_mode = 2
+metadata/_tab_index = 3

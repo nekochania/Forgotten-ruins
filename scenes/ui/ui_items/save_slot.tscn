@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://d01hlmbfdplij"]
+
+[node name="PanelContainer" type="PanelContainer" unique_id=95342145]
+offset_right = 764.0
+offset_bottom = 40.0
+
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=1581732713]
+layout_mode = 2
+alignment = 1
+
+[node name="InfoLabel" type="Label" parent="HBoxContainer" unique_id=579758592]
+layout_mode = 2
+text = "персонаж, дата, этаж"
+
+[node name="load_Button" type="Button" parent="HBoxContainer" unique_id=1495845286]
+layout_mode = 2
+text = "Загрузить"
+
+[node name="delete_Button" type="Button" parent="HBoxContainer" unique_id=19281294]
+layout_mode = 2
+text = "Удалить"

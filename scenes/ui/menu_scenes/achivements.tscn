@@ -1,0 +1,72 @@
+[gd_scene format=3 uid="uid://da3j1abx4urgr"]
+
+[ext_resource type="PackedScene" uid="uid://clg4lk3irufox" path="res://scenes/ui/ui_items/back_button.tscn" id="1_xts68"]
+
+[node name="Control" type="Control" unique_id=1144288633]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Background" type="ColorRect" parent="." unique_id=489637427]
+layout_mode = 0
+offset_right = 1151.0
+offset_bottom = 646.0
+color = Color(0, 0, 0, 1)
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=776150135]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 40
+theme_override_constants/margin_top = 40
+theme_override_constants/margin_right = 40
+theme_override_constants/margin_bottom = 40
+
+[node name="back_Button" parent="." unique_id=1403659426 instance=ExtResource("1_xts68")]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 0
+offset_left = 1011.0
+offset_top = 35.0
+offset_right = 1111.0
+offset_bottom = 89.0
+size_flags_horizontal = 0
+size_flags_vertical = 0
+vertical_icon_alignment = 2
+
+[node name="Label" type="Label" parent="." unique_id=145690765]
+layout_mode = 0
+offset_left = 40.0
+offset_top = 40.0
+offset_right = 926.0
+offset_bottom = 63.0
+text = "Достижения"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=632795029]
+layout_mode = 0
+offset_top = 108.0
+offset_right = 1151.0
+offset_bottom = 646.0
+alignment = 1
+
+[node name="ScrollContainer" type="ScrollContainer" parent="VBoxContainer" unique_id=375179658]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="AchievementGrid" type="GridContainer" parent="VBoxContainer/ScrollContainer" unique_id=1755199430]
+layout_mode = 2
+columns = 4
+
+[node name="EmptyLabel" type="Label" parent="." unique_id=663511204]
+layout_mode = 0
+offset_left = 5.0
+offset_top = 299.0
+offset_right = 1156.0
+offset_bottom = 322.0
+text = "Достижений пока нет "
+horizontal_alignment = 1

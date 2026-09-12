@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://clg4lk3irufox"]
+
+[ext_resource type="Script" uid="uid://cwa1ujj7ybpce" path="res://scripts/ui/back_button.gd" id="1_ru7fa"]
+
+[node name="back_Button" type="Button" unique_id=1403659426]
+offset_right = 41.0
+offset_bottom = 16.0
+text = "<-"
+script = ExtResource("1_ru7fa")
